@@ -11,7 +11,7 @@ Na iamgem em vermelho destaca-se o conector para os fios do motor.
 
 O controle do motor é feito no conector CONTROLE onde a tabela da verdade indica a lógica do funcionamento:
 
- A    B    DIR   ESQ
+ A    B    DIR   ESQ\n
  0    0     0     0
  1    0     1     0
  0    1     0     1
