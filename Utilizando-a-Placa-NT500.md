@@ -8,6 +8,7 @@ Na imagem destaca-se o conetor de energia para alimentar o motor.
 
 Apos isso, os fios do motor devem ser ligados ao conector MOTOR destacado na figura abaixo:
 ![image](https://github.com/NelsonBordin/controladoramosfet50A/assets/147778397/ac72d7a6-2254-4101-a3af-751f78ecbcf0)
+
 Na iamgem em vermelho destaca-se o conector para os fios do motor.
 
 O controle do motor é feito no conector CONTROLE onde a tabela da verdade indica a lógica do funcionamento:
