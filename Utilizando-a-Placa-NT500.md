@@ -3,6 +3,7 @@ Como utilizar a placa NT500 controlador para motor dc com escovas ate 50A?
 A placa precisa ser alimentada no plug VCC-MOTOR com a voltagem do motor (de 4 a 48volts);
 
 ![image](https://github.com/NelsonBordin/controladoramosfet50A/assets/147778397/3baa2b8c-bee6-4eec-a950-59a8fcb938a3)
+
 Na imagem destaca-se o conetor de energia para alimentar o motor.
 
 Apos isso, os fios do motor devem ser ligados ao conector MOTOR destacado na figura abaixo:
